@@ -1,0 +1,27 @@
+{
+  "name": "@in.ai.systems/node-api-template",
+  "version": "1.0.0",
+  "description": "template for all nodejs restapi microservices with typescript configuration",
+  "homepage": "https://github.com/Harsha2000-Developer/node-api-template#readme",
+  "bugs": {
+    "url": "https://github.com/Harsha2000-Developer/node-api-template/issues"
+  },
+  "repository": "git+https://github.com/Harsha2000-Developer/node-api-template.git",
+  "license": "MIT",
+  "author": "SriHarsha-Godavarthi <harsha.godavarthi20002@gmail.com>",
+  "type": "module",
+  "main": "server.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "app:develop": "tsc && node build/server.js",
+    "app:build": ""
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
